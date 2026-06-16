@@ -1,0 +1,34 @@
+{
+  "name": "web-test-execution-agent",
+  "version": "0.1.0",
+  "description": "Web 测试执行 Agent：用例 → 脚本 → 执行 → 报告（TypeScript + Playwright）",
+  "type": "module",
+  "bin": {
+    "wtea": "dist/cli/index.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck:generated": "tsc -p tsconfig.generated.json",
+    "lint": "eslint src",
+    "wtea": "node dist/cli/index.js",
+    "dev": "tsx src/cli/index.ts"
+  },
+  "dependencies": {
+    "allure-js-commons": "^3.0.9",
+    "commander": "^12.1.0",
+    "xlsx": "^0.18.5"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.17.0",
+    "@playwright/test": "^1.49.1",
+    "@types/node": "^22.10.5",
+    "allure-playwright": "^3.0.9",
+    "eslint": "^9.17.0",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2",
+    "typescript-eslint": "^8.19.1"
+  }
+}

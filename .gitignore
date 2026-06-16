@@ -1,0 +1,12 @@
+node_modules/
+dist/
+allure-results/
+allure-report/
+generated/
+.wtea/
+wtea-result.json
+test-results/
+*.log
+
+# Keep committed Page Object assets and their base/common helpers.
+!page-objects/
